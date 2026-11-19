@@ -1,8 +1,9 @@
 # robots.txt for ayansengupta.dev (RFC 9309)
 #
 # Policy: this is a public professional profile. Search engines and
-# user-triggered AI assistants may read and cite it. Bulk AI training
-# crawlers are asked not to use it. Content Signals: https://contentsignals.org/
+# user-triggered AI assistants may read and cite it. No crawler is blocked;
+# the Content-Signal line states the training preference without denying
+# access. Content Signals: https://contentsignals.org/
 
 User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=no
@@ -27,27 +28,5 @@ Allow: /
 
 User-agent: Perplexity-User
 Allow: /
-
-# AI training crawlers (disallowed)
-User-agent: GPTBot
-Disallow: /
-
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: Google-Extended
-Disallow: /
-
-User-agent: Applebot-Extended
-Disallow: /
-
-User-agent: CCBot
-Disallow: /
-
-User-agent: Bytespider
-Disallow: /
-
-User-agent: Amazonbot
-Disallow: /
 
 Sitemap: https://ayansengupta.dev/sitemap.xml
