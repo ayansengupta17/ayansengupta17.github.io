@@ -19,4 +19,4 @@ gem "kramdown-parser-gfm"
 gem "webrick"
 
 # Build-time HTML -> Markdown for the agent-facing text/markdown variants (see _plugins/markdown_for_agents.rb)
-gem "reverse_markdown", "~> 3.0"
+gem "reverse_markdown", "~> 3.1"
